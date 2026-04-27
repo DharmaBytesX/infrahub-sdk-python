@@ -17,6 +17,7 @@ const sidebars: SidebarsConfig = {
         'infrahubctl-generator',
         'infrahubctl-info',
         'infrahubctl-load',
+        'infrahubctl-marketplace',
         'infrahubctl-menu',
         'infrahubctl-object',
         'infrahubctl-protocols',

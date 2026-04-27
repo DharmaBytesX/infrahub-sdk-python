@@ -109,6 +109,9 @@ REST
 resources
 schema_mapping
 sdk
+semver
+stderr
+stdout
 subcommand
 subnet
 subtyping
